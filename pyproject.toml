@@ -1,0 +1,15 @@
+[project]
+name = "blog-recovery"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.12.3",
+    "internetarchive>=5.2.0",
+    "lxml>=5.3.0",
+    "markdownify>=0.14.1",
+    "py-tlsh>=4.7.2",
+    "requests>=2.32.3",
+    "waybackpack>=0.6.4",
+]
